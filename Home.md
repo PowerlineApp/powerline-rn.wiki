@@ -11,15 +11,15 @@ Solution: rm ./node_modules/react-native/local-cli/core/__fixtures__/files/packa
 
 To fix the long file name issue, I made some tweaks.https://github.com/PowerlineApp/powerline-rn/wiki/_new
 
-function getAndroidResourceIdentifier(asset: PackagerAsset) {
-  var folderPath = getBasePath(asset);
-  return (folderPath + '/' + asset.name)
-    .toLowerCase()
-    .replace(/\//g, '_')           // Encode folder structure in file name
-    .replace(/([^a-z0-9_])/g, '')  // Remove illegal chars
-    .replace(/^assets_/, '')
-    .substr(100);      // Remove "assets_" prefix
-}
+`function getAndroidResourceIdentifier(asset: PackagerAsset) {`
+  `var folderPath = getBasePath(asset);`
+  `return (folderPath + '/' + asset.name)`
+    `.toLowerCase()`
+    `.replace(/\//g, '_')           // Encode folder structure in file name`
+    `.replace(/([^a-z0-9_])/g, '')  // Remove illegal chars`
+    `.replace(/^assets_/, '')`
+    `.substr(100);      // Remove "assets_" prefix`
+`}`
 
 ## iOS
 
