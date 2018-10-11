@@ -8,7 +8,9 @@ Welcome to the powerline-rn wiki!
 
 Solution: rm ./node_modules/react-native/local-cli/core/__fixtures__/files/package.json
 * https://github.com/facebook/react-native/issues/16263#issuecomment-342401913
-To fix the long file name issue, I made some tweaks,
+
+To fix the long file name issue, I made some tweaks.https://github.com/PowerlineApp/powerline-rn/wiki/_new
+
 function getAndroidResourceIdentifier(asset: PackagerAsset) {
   var folderPath = getBasePath(asset);
   return (folderPath + '/' + asset.name)
@@ -16,7 +18,7 @@ function getAndroidResourceIdentifier(asset: PackagerAsset) {
     .replace(/\//g, '_')           // Encode folder structure in file name
     .replace(/([^a-z0-9_])/g, '')  // Remove illegal chars
     .replace(/^assets_/, '')
-    .substr(128);      // Remove "assets_" prefix
+    .substr(100);      // Remove "assets_" prefix
 }
 
 ## iOS
