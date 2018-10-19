@@ -20,6 +20,10 @@ To fix the long file name issue, I made some tweaks.https://github.com/Powerline
     `.replace(/^assets_/, '')`
     `.substr(100);      // Remove "assets_" prefix`
 `}`
+* uncompiled PNG file passed as argument. Must be compiled first into .flat file.. error: failed parsing overlays.
+
+Add android.enableAapt2=false on gradle.properties
+
 
 ## iOS
 
