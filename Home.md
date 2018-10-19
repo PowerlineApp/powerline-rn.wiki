@@ -24,6 +24,9 @@ To fix the long file name issue, I made some tweaks.https://github.com/Powerline
 
 Add android.enableAapt2=false on gradle.properties
 
+* error: Duplicate file. Original is here.
+
+https://github.com/facebook/react-native/issues/5787#issuecomment-383407482
 
 ## iOS
 
