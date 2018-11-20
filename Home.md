@@ -31,6 +31,11 @@ Add android.enableAapt2=false on gradle.properties
 
 https://github.com/facebook/react-native/issues/5787#issuecomment-383407482
 
+* Missing bundle file 
+
+`react-native bundle --platform android --dev false --entry-file index.android.js --bundle-output android/app/src/main/assets/index.android.bundle --assets-dest android/app/src/main/res`
+`react-native run-android`
+
 ## iOS
 
 * Deal with The name `react-native` was looked up in the Haste module map. It cannot be resolved ios build (ci Jenkins) in React native
