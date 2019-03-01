@@ -35,6 +35,8 @@ https://github.com/facebook/react-native/issues/5787#issuecomment-383407482
 
 `react-native bundle --platform android --dev false --entry-file index.android.js --bundle-output android/app/src/main/assets/index.android.bundle --assets-dest android/app/src/main/res`
 `react-native run-android`
+* Regarding image issues, please try to remove them first and do npm start
+
 
 ## iOS
 
